@@ -1,0 +1,628 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+body, html{
+    overflow-x: hidden;
+}
+
+:root{
+    --pcolor: darkslateblue;
+    --scolor: white;
+    --ycolor: gray;
+}
+
+nav{
+    position: fixed;
+    width: 100%;
+    height: 8%;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    padding: 5px 20px 0px 20px;
+    background: var(--pcolor) /*transparent*/;
+    color: var(--scolor);
+}
+
+nav ul{
+    display: flex;
+}
+
+nav ul li{
+    list-style-type: none;
+    margin-right: 50px;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: var(--scolor);
+    text-transform: uppercase;
+}
+
+.home{
+    overflow-x: hidden;
+    background: var(--pcolor);
+    color: var(--scolor);
+    width: 100vw;
+    height: 100vh;
+    padding: 18rem 0px 0px 4rem;
+    line-height: 1.5rem;
+}
+
+.page h2{
+    font-size: 2rem;
+    line-height: 2rem;
+    font-weight: lighter;
+}
+
+.page .pa{
+    display: flex;
+    margin-top: 2rem;
+}
+
+.pa button{
+    height: 2.5rem;
+    width: 10rem;
+    text-transform: uppercase;
+    margin-right: 2rem;
+    background-color: var(--scolor);
+    color: var(--pcolor);
+    border: none;
+    cursor: pointer;
+}
+
+.paag{
+    display: flex;
+}
+
+.paag .p p{
+    margin-right: 2rem;
+}
+
+p a{
+    text-decoration: none;
+    color: var(--scolor);
+}
+
+
+
+/*----------img--------*/
+.io{
+    background: whitesmoke;
+    width: 320px;
+    height: 250px;
+    border-radius: 20px;
+    margin-left: 45rem;
+    margin-top: -13rem;
+    padding: 1rem;
+    justify-content: center;
+}
+
+.i{
+    background: var(--ycolor);
+    border-radius: 3px;
+    width: 280px;
+    height: 210px;
+    padding: 4rem 5rem;
+}
+
+.i img{
+    background: var(--ycolor);
+    text-align: center;
+}
+
+
+
+
+/*------services-------*/
+
+.services{
+    overflow-x: hidden;
+    width: 100vw;
+    height: max-content;
+    background: var(--scolor);
+    padding: 2rem 30px 10rem 30px;
+}
+
+.icons{
+    text-align: right;
+}
+
+.icon{
+    opacity: 0.5;
+    font-size: 3rem;
+}
+
+.icons .fa-brands{
+    margin-left: 10px;
+    margin-top: 20px;
+    margin: 20px 10px 0px 2rem;
+    font-size: 3rem;
+    opacity: 0.5;
+}
+
+.serve{
+    display: flex;
+}
+
+b{
+    text-transform: uppercase;
+}
+
+.ser{
+    margin: 10rem 15rem 0px 5px;
+}
+
+.ser button{
+    background: var(--pcolor);
+    color: var(--scolor);
+    height: 2rem;
+    width: 10rem;
+    text-transform: uppercase;
+    margin-top: 1.5rem;
+    border: none;
+    cursor: pointer;
+}
+
+.service{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin-top: 5.5rem;
+}
+
+.se{
+    background: whitesmoke;
+    height: 185px;
+    width: 150px;
+    margin: 0px 0px 20px 30px;
+}
+
+.s{
+    background: var(--ycolor);
+    color: var(--scolor);
+    width: 150px;
+    height: 120px;
+    text-align: center;
+    padding-top: 3.3rem;
+}
+
+.si{
+    background: var(--pcolor);
+    text-align: center;
+    padding-top: 3.3rem;
+    color: var(--scolor);
+    width: 150px;
+    height: 120px;
+}
+
+.se h6{
+    text-transform: uppercase;
+    text-align: center;
+    margin-top: 5px;
+}
+
+.se p{
+    text-align: center;
+    font-weight: lighter;
+    margin-top: 5px;
+}
+
+
+/*-----about------*/
+
+
+.about{
+    width: 100vw;
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 20px;
+    /* background: var(--scolor); */
+}
+
+.abou{
+    width: 400px;
+    height: 279px;
+    background: var(--ycolor);
+    color: var(--scolor);
+    margin: 0px 0rem 0px 3rem;
+}
+
+.abo{
+    margin-right: 5rem;
+    text-align: left;
+}
+
+.abo h2{
+    margin-bottom: 5px;
+}
+
+.abo button{
+    background: var(--pcolor);
+    color: var(--scolor);
+    height: 2rem;
+    width: 10rem;
+    text-transform: uppercase;
+    margin-top: 1rem;
+    border: none;
+    cursor: pointer;
+}
+
+
+/*-------team-----*/
+
+.team{
+    overflow-x: hidden;
+    width: 100vw;
+    height: max-content;
+    margin-top: 10rem;
+    padding: 2rem;
+}
+
+.team-in{
+    text-align: center;
+    margin-bottom: 5rem;
+}
+
+.team-out{
+    display: flex;
+    text-align: left;
+}
+
+.team-out .abou{
+    height: 350px;
+}
+
+.tea{
+    margin-left: 5rem;
+}
+
+.tea button{
+    background: var(--pcolor);
+    color: var(--scolor);
+    height: 2rem;
+    width: 10rem;
+    text-transform: uppercase;
+    margin-top: 2rem;
+    margin-right: 10rem;
+    border: none;
+    text-align: center;
+    cursor: pointer;
+}
+
+.teee{
+    margin-top: 2rem;
+}
+
+.te{
+    display: flex;
+}
+
+.tee{
+    margin-left: 10px;
+    margin-bottom: 15px;
+}
+
+.tee h5{
+    text-transform: uppercase;
+}
+
+.t{
+    font-size: 3rem;
+    color: var(--pcolor);
+}
+
+
+/*-----blog-------*/
+
+.blog{
+    overflow-x: hidden;
+    width: 100%;
+    height: max-content;
+    background: var(--pcolor);
+    color: var(--scolor);
+    margin-top: 5rem;
+    padding-bottom: 2rem;
+}
+
+.blog-in{
+    background: var(--scolor);
+    color: var(--pcolor);
+    margin-bottom: 3rem;
+    margin-left: 2rem;
+    padding-left: 2rem;
+}
+
+h5{
+    text-transform: uppercase;
+}
+
+.blo{
+    display: block;
+}
+
+.blo .zebra{
+    display: flex;
+    justify-content: space-around;
+    gap: 5rem;
+    margin-left: 400px;
+}
+
+.blo .horse{
+    display: flex;
+    justify-content: space-around;
+    gap: 5rem;
+    margin-left: -60px;
+    margin-right: 20px;
+}
+
+.blo .tee{
+    width: 250px;
+    height: 100px;
+    background: var(--scolor);
+    color: var(--pcolor);
+    display: grid;
+    padding: 10px 10px 5px 10px;
+    font-size: 12px;
+    border-radius: 5px;
+}
+
+.a{
+    width: 250px;
+}
+.b .tee{
+    width: 250px;
+    font-size: 1.5rem;
+    text-align: center; 
+    padding-top: 44px;
+}
+.d{
+    width: 250px;
+}
+.e{
+    width: 250px;
+}
+.f{
+    width: 250px;
+}
+.g{
+    width: 250px;
+}
+.h{
+    width: 250px;
+}
+
+
+/*-------standpoint-------*/
+
+.stand{
+    overflow-x: hidden;
+    width: 100vw;
+    height: max-content;
+    padding: 5rem 3rem 0rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 20px;
+    background: whitesmoke;
+    color: var(--ycolor);
+}
+
+.stand .abou{
+    width: 400px;
+    height: 320px;
+    background: var(--ycolor);
+    color: var(--scolor);
+    margin: 0px 0rem 0px 3rem;
+}
+
+.stand .abo{
+    margin-right: 5rem;
+    text-align: left;
+}
+
+.stand .abo h2{
+    margin-bottom: 1rem;
+}
+
+.stand .abo button{
+    background: var(--pcolor);
+    color: var(--scolor);
+    height: 2rem;
+    width: 10rem;
+    text-transform: uppercase;
+    margin-top: 3rem;
+    border: none;
+    cursor: pointer;
+}
+
+/*-------comment--------*/
+
+.comment{
+    background: var(--scolor);
+    color: var(--ycolor);
+    width: 100vw;
+    height: 50vh;
+    padding: 3rem 2rem 3rem 2rem;
+    cursor: pointer;
+}
+
+.comet{
+    display: flex;
+    text-align: center;
+    justify-content: space-around;
+}
+
+.co{
+    display: flex;
+    justify-content: center;
+    margin-top: 1.5rem;
+}
+
+.coet{
+    height: 60px;
+    width: 60px;
+    background: var(--ycolor);
+    color: var(--scolor);
+    border-radius: 50%;
+    text-align: center;
+    padding-top: 20px;
+}
+
+.com{
+    margin: 15px 0px 0px 10px;
+}
+
+.com h5{
+    text-transform: uppercase;
+    color: var(--pcolor);
+}
+
+.less{
+    font-size: 3rem;
+    height: 60px;
+    width: 50px;
+    margin-top: 30px;
+    border: 3px solid var(--pcolor);
+    border-radius: 50%;
+}
+
+.great{
+    font-size: 3rem;
+    height: 60px;
+    width: 50px;
+    margin-top: 30px;
+    border: 3px solid var(--pcolor);
+    border-left-style: dashed;
+    border-radius: 50%;
+}
+
+
+/*------contact------*/
+
+
+.contact{
+    width: 100vw;
+    height: max-content;
+    background-color: var(--pcolor);
+    padding: 2rem 5rem;
+    display: flex;
+    justify-content: space-around;
+}
+
+.contac{
+    color: var(--ycolor);
+    line-height: 2rem;
+}
+
+.contac p{
+    text-transform: uppercase;
+    font-size: 0.7rem;
+}
+
+.contac h2{
+    color: var(--scolor);
+}
+
+.conta{
+    display: flex;
+}
+
+.cont button{
+    background: var(--ycolor);
+    color: var(--scolor);
+    height: 2rem;
+    width: 10rem;
+    text-transform: uppercase;
+    border: none;
+    margin: 20px 5px 0px 5px;
+    cursor: pointer;
+}
+
+.con button{
+    background: var(--scolor);
+    color: var(--pcolor);
+    height: 2rem;
+    width: 10rem;
+    text-transform: uppercase;
+    border: none;
+    margin: 20px 5px 0px 5px;
+    cursor: pointer;
+}
+
+
+
+
+/*-------footer--------*/
+
+.footer{
+    width: 100vw ;
+    padding: 2rem 3rem 0.5rem 3rem;
+    height: 55vh;
+}
+
+.foot{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.r{
+    display: flex;
+    margin: 10px 0px;
+}
+
+.r .check{
+    transition: all 0.5s linear;
+    cursor: pointer;
+}
+
+.r .check:hover{
+    transform: scale(1.1);
+}
+
+.r p{
+    margin-left: 10px;
+}
+
+.foot ul{
+    list-style-type: none;
+    text-transform: capitalize;
+    margin-top: 1rem;
+    color: var(--ycolor);
+}
+
+ul li{
+    line-height: 2rem;
+    transition: all 1s var(--pcolor);
+}
+
+ul li:hover{
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    color: var(--pcolor);
+    cursor: pointer;
+}
+
+ul li strong{
+    color: black;
+}
+
+.goods ul{
+    display: flex;
+    justify-content: space-between;
+}
+
+.goo{
+    margin-left: 50px;
+}
+
+.fa{
+    margin: 2rem 10px 0px 10px;
+}
+
+.footer h3{
+    text-align: center;
+    text-transform: uppercase;
+}
+

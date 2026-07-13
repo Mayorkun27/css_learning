@@ -1,0 +1,130 @@
+.good {
+    background-color: crimson;
+    color: pink;
+}
+.boy{
+    background-color: black;
+    color: aliceblue;
+    font-family: 'Courier New', Courier, monospace;
+}
+.lot{
+    background-color: aqua;
+    color: aquamarine;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.hill{
+    background-color: azure;
+    color: black;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.sad{
+    background-color: black;
+    color: blue;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.cut{
+    background-color: blanchedalmond;
+    color: blueviolet;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.you{
+    background-color: brown;
+    color: burlywood;
+    font-family: 'Times New Roman', Times, serif;
+}
+.jug{
+    background-color: cadetblue;
+    color: chartreuse;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.key{
+    background-color: chocolate;
+    color: chartreuse;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.mot{
+    background-color: cornflowerblue;
+    color: cornsilk;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.not{
+    background-color: darkblue;
+    color: darkviolet;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+
+
+
+
+
+
+table, tr, th, td, caption{
+    border: 2px solid #eee;
+    font-family: 'Courier New', Courier, monospace; 
+    border-collapse: collapse;
+    padding: 1.0rem;
+}
+
+
+.signupform{
+    background-color: green; 
+    width: 50%;
+    color: cornsilk;
+    margin: 5% ;
+
+}
+
+
+.p{
+    width: 10re;
+}
+
+.q{
+    width: 95%;
+    padding: 10px; 
+    height: 10px; 
+}
+
+.today {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    /* gap: 20px; */
+    gap: 20px;
+}
+
+.box {
+    width: 300px;
+    height: 200px;
+    background-color: red;
+}
+
+.boxes {
+    width: 300px;
+    height: 300px;
+    background-color: crimson;
+    margin: 30px;
+    padding: 20px;
+}
+
+.first {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.square{
+    background-color: black;
+    width: 300px;
+    height: 300px;
+}
+
+.jiu{
+    background-color: aqua;
+    color: brown;
+    width: 200px;
+    height: 200px;
+    margin-top: 30px;margin-bottom: 30px;margin-left: 30px;
+    padding: 30px;
+    text-align: center;
+}

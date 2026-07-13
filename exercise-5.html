@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise 5</title>
+    <link rel="stylesheet" href="exercise-5.css">
+    <link rel="stylesheet" href="fontawesome-free-6.4.2-web/css/all.css">
+</head>
+<body>
+    
+    <nav>
+        <div class="logo">
+            <b>Company</b>
+        </div>
+        <div class="nav-Links" id="navLinks">
+            <i class="fa fa-times" onclick="hideMenu()"></i>
+        <ul>
+            <li><a href="#home">home</a></li>
+            <li><a href="#advantages">advantages</a></li>
+            <li><a href="#how-it-works">how it works</a></li>
+            <li><a href="#features">features</a></li>
+        </ul>
+        </div>
+        <div class="but">
+            <i class="fa fa-phone"></i> start
+            <i class="fa fa-message"></i> start
+        </div>
+        <i class="fa fa-bars" onclick="showMenu()"></i>
+    </nav>
+
+
+
+
+
+
+
+
+
+
+    <!-------Javascript------>
+    <script>
+
+        var navLinks = document.getElementById("navLinks")
+
+        function showMenu(){
+            navLinks.style.right = "0";
+        }
+
+        function hideMenu(){
+            navLinks.style.right = "-200px";
+        }
+
+    </script>
+
+</body>
+</html>

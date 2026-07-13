@@ -1,0 +1,1002 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+body, html{
+    overflow-x: hidden;
+}
+
+:root{
+    --pcolor: #e9e8e8;
+    --scolor: white;
+    --ycolor: #8080938f;
+    --bcolor: #1a1a83;
+}
+
+nav{
+    position: fixed;
+    z-index: 1000;
+    width: 100%;
+    padding: 10px 2rem;
+    margin-bottom: 3rem;
+    display: flex;
+    justify-content: space-evenly;
+    background: var(--scolor);
+    color: var(--ycolor);
+}
+
+.logo{
+    /* width: 200px; */
+    height: 40px;
+    background: var(--scolor) transparent;
+    color: var(--ycolor);
+    font-weight: 900;
+    font-size: large;
+    text-align: center;
+    padding: 10px 0px;
+    text-transform: uppercase;
+}
+
+b{
+    text-transform: uppercase;
+}
+
+ul li{
+    display: inline-block;
+    text-transform: uppercase;
+    margin-top: 10px;
+}
+
+ul span{
+    font-weight: 900;
+    font-size: large;
+    color: black;
+}
+
+li a{
+    text-decoration: none;
+    color: var(--ycolor);
+    margin-left: 1.5rem;
+}
+
+a:hover{
+    text-decoration: underline;
+    text-underline-offset: 5px;
+    cursor: pointer;
+}
+
+.nav-Links{
+    display: flex;
+}
+
+nav .fa{
+    display: none;
+}
+
+.but .btn{
+    width: 120px;
+    height: 30px;
+    background: var(--bcolor);
+    color: var(--pcolor);
+    text-align: center;
+    text-transform: uppercase;
+    padding: 3px;
+    border-color: transparent;
+    border-radius: 5px;
+    margin: 10px -10px 0px 20px;
+}
+
+
+/*-----nav media-----*/
+
+@media(max-width: 700px){
+
+    nav{
+        padding: 5px 3px 7px 0px;
+        justify-content: space-around;
+    }
+
+    .logo{
+        width: 200px;
+        height: 30px;
+        padding: 6px;
+        text-transform: uppercase;
+    }
+    
+
+    .logo b{
+        font-size: 20px;
+    }
+
+    .nav-Links ul li{
+        display: block;
+        margin-bottom: 20px;
+    }
+
+    a:hover{
+        text-decoration: none;
+    }
+    
+
+    nav .nav-Links{
+        position: absolute;
+        background: var(--pcolor);
+        height: 100vh;
+        width: 200px;
+        top: 0;
+        right: -200px;
+        text-align: left;
+        z-index: 2;
+        transition: 1s;
+    }
+
+    .nav-Links ul li::after{
+        content: '';
+        width: 0%;
+        height: 2px;
+        background: var(--ycolor);
+        display: block;
+        margin: auto;
+        transition: 0.5s;
+    }
+    
+    .nav-Links ul li:hover::after{
+        width: 100%;
+    }
+    
+
+    nav .fa{
+        display: block;
+        color: var(--pcolor);
+        cursor: pointer;
+        font-size: 22px;
+        margin-top: 5px;
+        margin-right: 10px;
+    }
+
+    .fa-times{
+        margin-top: 20px;
+        margin-left: 20px;
+    }
+
+    .nav-Links ul{
+        padding-top: 20px;
+    }
+
+    .but .btn{
+        width: 100px;
+        margin: 5px 20px 3px 0px;
+    }
+    
+}
+
+
+/*------home-----*/
+
+.home{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: space-between;
+    background: var(--pcolor);
+    color: var(--ycolor);
+    padding: 13rem 2rem 3rem 5rem;
+}
+
+.home h2{
+    margin: 1rem 0px;
+    text-transform: capitalize;
+    line-height: 2.5rem;
+    color: black;
+    font-size: 2rem;
+}
+
+.hom .btns{
+    width: 200px;
+    height: 30px;
+    background: var(--bcolor);
+    color: var(--scolor);
+    text-transform: uppercase;
+    border: none;
+    padding: 3px;
+    border-color: transparent;
+    border-radius: 5px;
+    transition: transform 0.5s ease-in-out;
+}
+
+.hom .btns:hover{
+    transform: scale(1.1);
+    font-weight: 600;
+}
+
+.home .background{
+    width: 200px;
+    height: 200px;
+    padding: 5rem 3rem;
+    margin-right: 2rem;
+    justify-content: center;
+    background: var(--ycolor);
+    color: var(--scolor);
+}
+
+
+/*-------home media-----*/
+
+@media (max-width:700px) {
+    
+
+    .home{
+        height: max-content;
+        display: grid;
+        justify-content: center;
+        padding: 5rem 1rem 3rem 0rem;
+    }
+    
+    .home h2{
+        font-size: 1.9rem;
+    }
+    
+    .hom .btns{
+        width: 180px;
+    }
+    
+    .home .background{
+        height: 180px;
+        padding: 4rem 3rem;
+        margin-top: 1.5rem;
+    }
+
+    
+}
+
+
+/*-----advantages------*/
+
+.advantages{
+    width: 100%;
+    height: max-content;
+    background: #fff;
+    color: var(--ycolor);
+    text-transform: capitalize;
+    padding: 2rem 0;
+    align-items: center;
+}
+
+.advantages .contain{
+    text-align: center;
+}
+
+.advantages h2{
+    margin-bottom: 10px;
+}
+
+.advantages .container{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.box-container{
+    display: inline-block;
+    margin: 3rem 3rem;
+    margin-left: 5rem;
+    text-align: center;
+}
+
+.box-container b{
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.box-container img{
+    width: 100px;
+    height: 100px;
+    background: var(--ycolor);
+    color: var(--scolor);
+    padding: 40px;
+    border-radius: 50%;
+}
+
+
+/*-----advantages media-------*/
+
+@media (max-width:700px) {
+    
+    .advantages{
+        width: 100%;
+        height: max-content;
+        padding: 3rem 1rem;
+    }
+    
+    .advantages .container{
+        display: grid;
+        justify-content: center;
+        padding-right: 2rem;
+        margin-top: 2rem;
+    }
+    
+    .box-container{
+        display: inline-block;
+        margin: 1rem 3rem;
+        margin-left: 5rem;
+    }
+    
+}
+
+
+/*-------how it works------*/
+
+.how-it-works{
+    width: 100%;
+    height: max-content;
+    background: var(--scolor);
+    color: var(--ycolor);
+    display: flex;
+    justify-content: space-between;
+    padding: 2rem 5rem;
+}
+
+.how-it h2{
+    text-transform: capitalize;
+    color: rgb(81, 78, 78);
+    margin-top: 50px;
+}
+
+.how-it p{
+    line-height: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.how-it .btn{
+    width: 120px;
+    height: 30px;
+    background: var(--bcolor);
+    color: var(--pcolor);
+    text-align: center;
+    text-transform: uppercase;
+    padding: 3px;
+    border-color: transparent;
+    border-radius: 5px;
+    margin: 10px 10px 0px 0px;
+    transition: transform 0.5s ease-in-out;
+}
+
+.how-it .btn:hover{
+    transform: scale(1.1);
+    font-weight: 600;
+}
+
+.how-it .link{
+    width: 120px;
+    height: 30px;
+    background: transparent;
+    color: var(--bcolor);
+    text-align: center;
+    text-transform: uppercase;
+    padding: 5px;
+    border: none;
+    margin: 10px 10px 0px 0px;
+}
+
+.link .fa-brands{
+    color: var(--bcolor);
+    margin-right: 5px;
+}
+
+.link a{
+    text-decoration: none;
+}
+
+.how-{
+    display: grid;
+    margin-top: 50px;
+}
+
+.step{
+    display: flex;
+}
+
+.number{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: var(--pcolor);
+    color: var(--ycolor);
+    margin-right: 30px;
+    display: grid;
+    place-items: center;
+}
+
+.steps{
+    margin-bottom: 30px;
+}
+
+.steps h3{
+    text-transform: capitalize;
+    margin-bottom: 10px;
+    color: rgb(81, 78, 78);
+}
+
+
+
+/*------how it works media-------*/
+
+@media (max-width:700px) {
+    
+    .how-it-works{
+        width: 100%;
+        height: max-content;
+        font-size: 11px;
+        padding: 2rem 0.5rem;
+    }
+    
+    .how-it .btn{
+        margin: 10px 10px 5px 0px;
+    }
+    
+    .step{
+        display: grid;
+        margin-left: 5px;
+    }
+    
+    .number{
+        width: 30px;
+        height: 30px;
+        padding: 7px;
+    }
+    
+}
+
+
+/*------value-------*/
+
+.value{
+    width: 100%;
+    height: max-content;
+    background: var(--ycolor);
+    color: var(--scolor);
+    padding: 1rem 5rem;
+    display: flex;
+    justify-content: space-between;
+}
+
+.Vtitle{
+    text-transform: capitalize;
+    font-size: 19px;
+}
+
+.Vtitle p{
+    font-size: initial;
+}
+
+
+/*------value media-----*/
+
+@media (max-width:700px) {
+    
+
+    .value{
+        padding: 4px 1.5rem;
+    }
+    
+    .Vtitle{
+        font-size: 10px;
+        margin-top: 10px;
+    }
+
+    .Vtitle h1{
+        font-size: 20px;
+    }
+
+    .Vtitle p{
+        font-size: inherit;
+    }
+
+    .Vcontent{
+        font-size: 10px;
+        margin-left: 10px;
+    }
+    
+}
+
+
+/*-----features-----*/
+
+.features{
+    width: 100%;
+    height: max-content;
+    background: var(--scolor);
+    color: var(--ycolor);
+    display: flex;
+    justify-content: space-between;
+    padding: 2rem 4rem 2rem 2rem;
+}
+
+.Fimg{
+    width: 300px;
+    height: 300px;
+    background: var(--ycolor);
+    color: var(--scolor);
+    padding: 7rem 5rem;
+    margin-left: 3rem;
+}
+
+.Fpart{
+    margin-left: -5rem;
+    width: 30rem;
+    font-size: 12px;
+    display: grid;
+    justify-content: space-between;
+}
+
+.Fintro h2{
+    text-transform: capitalize;
+    font-weight: 700;
+}
+
+.Ftype{
+    display: flex;
+    gap: 1rem;
+}
+
+.Fsec .Fano{
+    background: var(--scolor);
+    width: 70px;
+    height: 70px;
+    border: 2px solid var(--ycolor);
+    padding: 25px 10px;
+}
+
+.Fsec h3{
+    text-transform: capitalize;
+}
+
+
+/*-------features------*/
+
+
+@media (max-width:700px) {
+
+    
+    .features{
+        display: grid;
+        justify-content: center;
+        padding: 2rem;
+    }
+    
+    .Fimg{
+        width: 250px;
+        height: 250px;
+        padding: 7rem 4rem;
+    }
+    
+    .Fpart{
+        width: 100%;
+        font-size: 10px;
+        text-align: left;
+        margin: 20px 10px;
+    }
+
+    .Fintro{
+        margin-bottom: 20px;
+    }
+    
+    .Ftype{
+        display: grid;
+        justify-content: center;
+        grid-template-columns: 1fr;
+    }
+    
+    .Fsec{
+        display: flex;
+        gap: 1.5rem;
+    }
+    
+    
+}
+
+/*--------specification-------*/
+
+
+.specification{
+    width: 100%;
+    height: max-content;
+    background: var(--scolor);
+    display: grid;
+    justify-content: center;
+    padding: 2rem 3rem;
+    text-transform: capitalize;
+}
+
+.specify{
+    background: var(--ycolor);
+    color: var(--pcolor);
+    width: 60rem;
+    height: 15rem;
+    text-align: center;
+    padding: 5rem 2rem;
+    border-radius: 20px;
+    font-size: 20px;
+}
+
+.specific{
+    display: flex;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.spec{
+    background: var(--ycolor);
+    color: var(--pcolor); 
+    width: 29rem;
+    height: 7.5rem;
+    border-radius: 20px;
+    text-align: center;
+    padding: 1.2rem 0px;
+}
+
+.specif{
+    background: var(--ycolor);
+    color: var(--pcolor);
+    width: 29rem;
+    height: 7.5rem;
+    border-radius: 20px;
+    text-align: center;
+    padding: 1.2rem 0px;
+}
+
+
+/*----spec media----*/
+
+@media (max-width:700px) {
+    
+    .specification{
+        display: grid;
+        justify-content: center;
+        padding: 2rem 0rem;
+        font-size: 10px;
+    }
+    
+    .specify{
+        width: 20rem;
+        height: 10rem;
+        padding: 4rem 2rem;
+        font-size: 10px;
+    }
+    
+    .spec{
+        width: 9rem;
+        height: 7.5rem;
+        padding: 1rem 5px;
+    }
+    
+    .specif{
+        width: 9rem;
+        height: 7.5rem;
+        padding: 1rem 5px;
+    }
+    
+    
+    
+}
+
+
+
+/*-------products------*/
+
+.products{
+    width: 100%;
+    height: max-content;
+    background: var(--ycolor);
+    color: var(--pcolor);
+    display: grid;
+    padding: 2rem 5rem;
+}
+
+.products h2{
+    text-align: center;
+    text-transform: capitalize;
+}
+
+.explanation{
+    display: flex;
+    justify-content: space-between;
+    margin: 2rem 0px;
+}
+
+.explanation img{
+    width: 250px;
+    height: 200px;
+    background: var(--pcolor);
+    color: var(--ycolor);
+    padding: 5rem 4rem;
+    border-top-left-radius: 20rem;
+    border-top-right-radius: 2rem;
+    border-bottom-right-radius: 15rem;
+    border-bottom-left-radius: 5rem;
+}
+
+.product{
+    display: flex;
+    justify-content: space-between;
+    margin: 2rem 0rem;
+}
+
+.product img{
+    width: 250px;
+    height: 200px;
+    background: var(--pcolor);
+    color: var(--ycolor);
+    padding: 5rem 4rem;
+    border-top-left-radius: 15rem;
+    border-top-right-radius: 5rem;
+    border-bottom-right-radius: 20rem;
+    border-bottom-left-radius: 2rem;
+}
+
+
+/*----------products---------*/
+
+
+@media (max-width:700px) {
+    
+    .products{
+        width: 100%;
+        height: max-content;
+        background: var(--ycolor);
+        color: var(--pcolor);
+        display: grid;
+        padding: 2rem .5rem;
+    }
+
+    .explanation{
+        gap: 10px;
+        margin: 2rem 0px;
+        font-size: 10px;
+    }
+    
+    .explanation img{
+        width: 240px;
+        height: 150px;
+        padding: 4rem 3rem;
+        margin-top: 4rem;
+        border-top-left-radius: 20rem;
+        border-top-right-radius: 2rem;
+        border-bottom-right-radius: 15rem;
+        border-bottom-left-radius: 5rem; 
+    }
+
+    .product{
+        margin: 2rem 0rem;
+        font-size: 10px;
+    }
+    
+    .product img{
+        width: 240px;
+        height: 150px;
+        padding: 4rem 3rem;
+        margin-top: 3rem;
+        border-top-left-radius: 15rem;
+        border-top-right-radius: 5rem;
+        border-bottom-right-radius: 20rem;
+        border-bottom-left-radius: 2rem;
+    }
+
+    
+}
+
+
+/*----newsletter-----*/
+
+.newsletter{
+    text-align: center;
+    background: var(--scolor);
+    color: var(--ycolor);
+    padding: 3rem 2rem;
+}
+
+.newsletter h2{
+    text-transform: capitalize;
+    margin-bottom: 5px;
+}
+
+.newslet{
+    margin: 15px;
+}
+
+input{
+    width: 18rem;
+    height: 2rem;
+    text-indent: 10px;
+    margin: 10px 0px;
+}
+
+::placeholder{
+    text-indent: 10px;
+    text-transform: capitalize;
+    padding: 5px 0px;
+}
+
+.newslet .btn{
+    width: 120px;
+    height: 30px;
+    background: var(--bcolor);
+    color: var(--pcolor);
+    text-align: center;
+    text-transform: uppercase;
+    padding: 3px;
+    border-color: transparent;
+    cursor: pointer;
+    border-radius: 5px;
+    margin: 10px 10px 0px 10px;
+    transition: transform 0.5s ease-in-out;
+}
+
+.news{
+    text-align: center;
+    text-transform: capitalize;
+    margin-right: 10rem;
+}
+
+.newslet .btn:hover{
+    transform: scale(1.1);
+    font-weight: 600;
+}
+
+
+/*-----newsletter media------*/
+
+
+@media (max-width:700px) {
+    
+    .newslet{
+        margin: 0px;
+    }
+    
+    input{
+        width: 16rem;
+    }
+    
+    .news{
+        margin-top: 10px;
+        margin-right: 0rem;
+    }
+    
+     
+}
+
+
+
+/*----contact us------*/
+
+.contact{
+    background: var(--scolor);
+    color: var() black;
+    width: 100%;
+    height: max-content;
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    padding: 2rem 1rem;
+}
+
+.contac{
+    width: 25rem;
+    height: 25rem;
+    background: var(--ycolor);
+    color: var(--pcolor);
+    padding: 11rem 9rem;
+}
+
+.conta h2{
+    text-transform: capitalize;
+}
+
+.conta .btn{
+    width: 120px;
+    height: 30px;
+    background: var(--bcolor);
+    color: var(--pcolor);
+    text-align: center;
+    text-transform: uppercase;
+    padding: 3px;
+    border-color: transparent;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 10px 10px 0px 0px;
+    transition: transform 0.5s ease-in-out;
+}
+
+.conta .btn:hover{
+    transform: scale(1.1);
+    font-weight: 600;
+}
+
+/*----contact media-----*/
+
+
+@media (max-width:700px) {
+    
+
+    .contact{
+        display: grid;
+        justify-content: center;
+        gap: 1rem;
+        padding: 2rem 1rem;
+    }
+    
+    .contac{
+        width: 250px;
+        height: 250px;
+        padding: 7rem 4rem;
+        margin-left: 1.5rem;
+    }
+    
+}
+
+
+/*-----footer------*/
+
+footer{
+    width: 100%;
+    height: max-content;
+    text-align: center;
+    background: var(--ycolor);
+    color: var(--scolor);
+    padding: 2rem 1rem 0.5rem 1rem;
+    margin-top: 3rem;
+    text-transform: capitalize;
+}
+
+footer .icon{
+    margin-bottom: 10px;
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+}
+
+.icon a{
+    color: var(--scolor);
+}
+
+footer ul li a{
+    color: var(--scolor);
+}
+
+.watermark{
+    margin-top: 10px;
+}
+
+
+/*----footer media------*/
+
+@media (max-width:700px) {
+    
+    footer{
+        width: 100%;
+        height: max-content;
+        text-align: center;
+        background: var(--ycolor);
+        color: var(--scolor);
+        padding: 2rem 1rem 0.5rem 1rem;
+        margin-top: 3rem;
+        text-transform: capitalize;
+    }
+    
+    footer ul{
+        display: grid;
+    }
+    
+    .watermark{
+        font-size: 14px;
+    }
+    
+    
+
+}
+
+
+
+
